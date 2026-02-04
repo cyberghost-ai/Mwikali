@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mwikali, You Are My Everything | Glen</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;600;700&family=Dancing+Script:wght@700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0b2e 50%, #2d0b3a 100%);
+            min-height: 100vh;
+            color: #f8f0e3;
+            overflow-x: hidden;
+            position: relative;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path fill="%23ff3366" d="M16 3.2c-3.5 0-6.4 2.9-6.4 6.4 0 3.5 2.9 6.4 6.4 6.4 3.5 0 6.4-2.9 6.4-6.4 0-3.5-2.9-6.4-6.4-6.4zm0-3.2c5.3 0 9.6 4.3 9.6 9.6 0 5.3-4.3 9.6-9.6 9.6-5.3 0-9.6-4.3-9.6-9.6 0-5.3 4.3-9.6 9.6-9.6zm-4.8 24l4.8-8 4.8 8h-9.6z"/></svg>'), auto;
+        }
+
+        /* Luxurious Background */
+        .luxury-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 51, 102, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(123, 97, 255, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(255, 193, 7, 0.1) 0%, transparent 50%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Romantic Header */
+        .header {
+            text-align: center;
+            margin-bottom: 80px;
+            padding: 60px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255, 51, 102, 0.1), rgba(123, 97, 255, 0.1));
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 
+                0 25px 60px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            z-index: -1;
+        }
+
+        .her-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 6rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, #ff3366, #ff758c, #7b61ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            text-shadow: 0 20px 40px rgba(255, 51, 102, 0.3);
+            animation: nameGlow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes nameGlow {
+            0% { text-shadow: 0 0 20px rgba(255, 51, 102, 0.3), 0 0 40px rgba(255, 117, 140, 0.2); }
+            100% { text-shadow: 0 0 30px rgba(255, 51, 102, 0.5), 0 0 60px rgba(255, 117, 140, 0.3), 0 0 80px rgba(123, 97, 255, 0.2); }
+        }
+
+        .subtitle {
+            font-size: 1.6rem;
+            color: #ffd166;
+            font-weight: 300;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .intro-quote {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #ff9eb5;
+            max-width: 600px;
+            margin: 40px auto 0;
+            line-height: 1.8;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+        }
+
+        /* Sensual Question Box */
+        .question-box {
+            background: linear-gradient(135deg, rgba(255, 51, 102, 0.15) 0%, rgba(123, 97, 255, 0.1) 100%);
+            backdrop-filter: blur(25px);
+            border-radius: 25px;
+            padding: 60px 40px;
+            margin: 60px 0;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 
+                0 20px 60px rgba(255, 51, 102, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .question-box:hover {
+            transform: translateY(-10px) scale(1.01);
+        }
+
+        .question-box::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #ff3366, #ff758c, #7b61ff, #ff3366);
+            border-radius: 27px;
+            z-index: -1;
+            opacity: 0.3;
+            animation: borderGlow 4s linear infinite;
+        }
+
+        @keyframes borderGlow {
+            0% { opacity: 0.3; filter: blur(5px); }
+            50% { opacity: 0.5; filter: blur(10px); }
+            100% { opacity: 0.3; filter: blur(5px); }
+        }
+
+        .question {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 60px;
+            line-height: 1.3;
+            position: relative;
+            z-index: 2;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Intimate Buttons */
+        .buttons-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .btn {
+            padding: 25px 60px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 2px;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.7s;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn-yes {
+            background: linear-gradient(45deg, #ff3366, #ff758c);
+            color: white;
+            box-shadow: 
+                0 15px 40px rgba(255, 51, 102, 0.4),
+                0 0 30px rgba(255, 117, 140, 0.3);
+            font-size: 1.8rem;
+            padding: 30px 70px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-yes:hover {
+            transform: translateY(-8px) scale(1.08);
+            box-shadow: 
+                0 25px 60px rgba(255, 51, 102, 0.6),
+                0 0 40px rgba(255, 117, 140, 0.5);
+            letter-spacing: 4px;
+        }
+
+        .btn-yes:active {
+            transform: translateY(-2px) scale(1.04);
+        }
+
+        .btn-no {
+            background: rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 20px 40px;
+            font-size: 1.2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-no:hover {
+            background: rgba(255, 255, 255, 0.12);
+            color: white;
+            transform: scale(0.95);
+        }
+
+        /* GIF Display - Intimate Reveal */
+        .gif-display {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(30px);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 80px auto;
+            max-width: 900px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 
+                0 20px 60px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            display: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gif-display.active {
+            display: block;
+            animation: intimateReveal 2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes intimateReveal {
+            0% { 
+                opacity: 0; 
+                transform: translateY(50px) scale(0.9); 
+                filter: blur(20px);
+            }
+            100% { 
+                opacity: 1; 
+                transform: translateY(0) scale(1); 
+                filter: blur(0);
+            }
+        }
+
+        .gif-container {
+            width: 100%;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 30px 0;
+            position: relative;
+            background: linear-gradient(45deg, rgba(255, 51, 102, 0.1), rgba(123, 97, 255, 0.1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gif-placeholder {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 15px;
+            display: block;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .gif-placeholder:hover {
+            transform: scale(1.02);
+        }
+
+        /* Ultimate Love Message */
+        .love-message-section {
+            background: linear-gradient(135deg, rgba(255, 51, 102, 0.1) 0%, rgba(123, 97, 255, 0.05) 100%);
+            backdrop-filter: blur(40px);
+            border-radius: 30px;
+            padding: 80px 60px;
+            margin: 80px 0;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 
+                0 30px 80px rgba(255, 51, 102, 0.25),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            display: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .love-message-section.active {
+            display: block;
+            animation: messageAppear 2.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes messageAppear {
+            0% { 
+                opacity: 0; 
+                transform: translateY(80px) rotateX(90deg); 
+            }
+            100% { 
+                opacity: 1; 
+                transform: translateY(0) rotateX(0); 
+            }
+        }
+
+        .message-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: #ff758c;
+            text-align: center;
+            margin-bottom: 60px;
+            text-shadow: 0 10px 30px rgba(255, 117, 140, 0.4);
+            position: relative;
+        }
+
+        .message-title::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ff3366, transparent);
+        }
+
+        .intimate-message {
+            font-size: 1.5rem;
+            line-height: 2;
+            color: #f8f0e3;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            border-left: 5px solid #ff3366;
+            position: relative;
+        }
+
+        .intimate-message p {
+            margin-bottom: 35px;
+            position: relative;
+            padding-left: 40px;
+            opacity: 0;
+            animation: fadeInParagraph 1s ease forwards;
+            animation-delay: calc(var(--i) * 0.5s);
+        }
+
+        @keyframes fadeInParagraph {
+            to { opacity: 1; }
+        }
+
+        .intimate-message p::before {
+            content: '💖';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            font-size: 1.8rem;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        /* Sensual Signature */
+        .sensual-signature {
+            text-align: center;
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        .signature-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: #ffd166;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+        }
+
+        .my-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            background: linear-gradient(45deg, #ff3366, #7b61ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-top: 20px;
+            letter-spacing: 5px;
+            text-shadow: 0 10px 30px rgba(255, 51, 102, 0.3);
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0;
+        }
+
+        .heart-particle {
+            color: #ff3366;
+            font-size: 24px;
+            animation: floatUp 8s ease-in-out infinite;
+        }
+
+        .sparkle {
+            width: 6px;
+            height: 6px;
+            background: #ffd166;
+            border-radius: 50%;
+            box-shadow: 0 0 20px #ffd166;
+            animation: sparkleFloat 6s ease-in-out infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+                transform: scale(1);
+            }
+            90% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-100px) rotate(720deg) scale(0);
+                opacity: 0;
+            }
+        }
+
+        @keyframes sparkleFloat {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+                transform: translateY(-100px) rotate(180deg);
+            }
+        }
+
+        /* Error Message - Intimate */
+        .intimate-error {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            background: linear-gradient(45deg, rgba(255, 51, 102, 0.9), rgba(123, 97, 255, 0.9));
+            color: white;
+            padding: 25px 35px;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(255, 51, 102, 0.4);
+            display: none;
+            z-index: 1000;
+            animation: slideInRight 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            max-width: 450px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        @keyframes slideInRight {
+            from { transform: translateX(100%) rotate(10deg); opacity: 0; }
+            to { transform: translateX(0) rotate(0); opacity: 1; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .her-name { font-size: 3.8rem; }
+            .question { font-size: 3rem; }
+            .buttons-container { flex-direction: column; align-items: center; }
+            .btn { width: 100%; max-width: 350px; }
+            .message-title { font-size: 3.5rem; }
+            .intimate-message { font-size: 1.2rem; padding: 20px; }
+            .gif-container { height: 350px; }
+        }
+
+        /* Custom Cursor */
+        body:hover {
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path fill="%23ff3366" d="M16 3.2c-3.5 0-6.4 2.9-6.4 6.4 0 3.5 2.9 6.4 6.4 6.4 3.5 0 6.4-2.9 6.4-6.4 0-3.5-2.9-6.4-6.4-6.4zm0-3.2c5.3 0 9.6 4.3 9.6 9.6 0 5.3-4.3 9.6-9.6 9.6-5.3 0-9.6-4.3-9.6-9.6 0-5.3 4.3-9.6 9.6-9.6zm-4.8 24l4.8-8 4.8 8h-9.6z"/></svg>'), auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Luxury Background -->
+    <div class="luxury-bg"></div>
+
+    <div class="container">
+        <!-- Romantic Header -->
+        <header class="header">
+            <div class="subtitle">An Intimate Message For The Woman Who Stole My Heart</div>
+            <h1 class="her-name">Mwikali</h1>
+            <div class="intro-quote">
+                "In your eyes, I found my home. In your heart, I found my forever."
+            </div>
+        </header>
+
+        <!-- Sensual Question Box -->
+        <div class="question-box">
+            <div class="question">
+                My beautiful Mwikali,<br>
+                will you be my Valentine<br>
+                and make me the happiest man alive?
+            </div>
+            
+            <div class="buttons-container">
+                <button class="btn btn-yes" id="yesBtn">
+                    <i class="fas fa-heart"></i> YES, MY LOVE
+                </button>
+                <button class="btn btn-no" id="noBtn">
+                    <i class="fas fa-times"></i> No
+                </button>
+            </div>
+        </div>
+
+        <!-- Intimate GIF Reveal -->
+        <div class="gif-display" id="gifDisplay">
+            <h3 style="text-align: center; margin-bottom: 30px; color: #ff9eb5; font-size: 2rem; font-family: 'Dancing Script', cursive;">
+                This is how you make my heart feel every single day...
+            </h3>
+            <div class="gif-container">
+                <!-- YOUR GIF - Just update the filename -->
+                <img src="giphy.gif" class="gif-placeholder" 
+                     onerror="this.onerror=null; this.src=''; this.className='gif-placeholder default'; this.style.background='linear-gradient(45deg, rgba(255, 51, 102, 0.2), rgba(123, 97, 255, 0.2))'; this.style.display='flex'; this.style.alignItems='center'; this.style.justifyContent='center'; this.innerHTML='<div style=\"text-align: center; color: #ff9eb5; padding: 40px;\"><i class=\"fas fa-heart\" style=\"font-size: 4rem; margin-bottom: 20px;\"></i><p style=\"font-size: 1.4rem;\">My love for you is the real magic here</p></div>';">
+            </div>
+            <p style="text-align: center; color: #ffd166; margin-top: 20px; font-size: 1.2rem; font-style: italic;">
+                Just like this GIF, my love for you is endless, beautiful, and always in motion...
+            </p>
+        </div>
+
+        <!-- Ultimate Love Message -->
+        <div class="love-message-section" id="loveMessageSection">
+            <h2 class="message-title">My Heart's Deepest Truth</h2>
+            
+            <div class="intimate-message" id="intimateMessage">
+                <!-- Your intimate message will be inserted here by JavaScript -->
+            </div>
+
+            <div class="sensual-signature">
+                <div class="signature-text">With every fiber of my being,</div>
+                <div class="my-name">Glen</div>
+                <p style="margin-top: 30px; color: #ff9eb5; font-size: 1.2rem;">
+                    The man who loves you more than words could ever express
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Intimate Error Message -->
+    <div class="intimate-error" id="errorMessage">
+        <i class="fas fa-heartbeat" style="margin-right: 15px; color: #ffd166;"></i>
+        <span id="errorText">My heart only knows your "yes", my love...</span>
+    </div>
+
+    <script>
+        // DOM Elements
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const errorMessage = document.getElementById('errorMessage');
+        const errorText = document.getElementById('errorText');
+        const gifDisplay = document.getElementById('gifDisplay');
+        const loveMessageSection = document.getElementById('loveMessageSection');
+        const intimateMessage = document.getElementById('intimateMessage');
+
+        // Your ULTIMATE love message for Mwikali
+        const ultimateLoveMessage = [
+            "My dearest Mwikali, from the moment you walked into my life, every breath I take has been for you. When I look at you, I see my future, my happiness, my everything.",
+            
+            "Your smile is my favorite sunrise, your laughter my favorite melody. The way your eyes light up when you're happy makes my heart beat faster every single time. I love how you make me feel - like I'm the only man in the world.",
+            
+            "Baby, I love you more than words could ever capture. I love the way you bite your lip when you're thinking. I love the way you snuggle close when you sleep. I love the sound of your voice first thing in the morning. I love every single thing about you.",
+            
+            "You are the most beautiful woman I've ever known - inside and out. Your kindness melts me, your intelligence inspires me, your strength empowers me, and your love completes me. You are my dream come true.",
+            
+            "Every touch, every kiss, every moment with you is electric. Your skin against mine feels like home. Your lips on mine taste like forever. When we're together, the rest of the world disappears.",
+            
+            "I promise you this, my love: I will spend every day making you feel cherished, adored, and deeply loved. I will be your shelter in the storm, your laughter in the joy, and your partner in every adventure.",
+            
+            "This Valentine's Day, I don't just want to celebrate love - I want to celebrate OUR love. The incredible, passionate, once-in-a-lifetime love that we share. A love that grows stronger and deeper every single day.",
+            
+            "You are my always, my forever, my endless love. My heart beats only for you, my soul searches only for you, my life is meant only for you. I am completely, utterly, and forever yours."
+        ];
+
+        // Create floating elements
+        function createFloatingElements(type, count = 10) {
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const element = document.createElement('div');
+                    element.classList.add('floating-element', type === 'heart' ? 'heart-particle' : 'sparkle');
+                    
+                    if (type === 'heart') {
+                        element.innerHTML = Math.random() > 0.5 ? '💖' : '❤️';
+                        element.style.fontSize = `${Math.random() * 30 + 20}px`;
+                        element.style.color = Math.random() > 0.5 ? '#ff3366' : '#ff758c';
+                    }
+                    
+                    element.style.left = `${Math.random() * 100}%`;
+                    element.style.animationDelay = `${Math.random() * 5}s`;
+                    element.style.opacity = `${Math.random() * 0.7 + 0.3}`;
+                    
+                    document.body.appendChild(element);
+                    
+                    setTimeout(() => element.remove(), 8000);
+                }, i * 200);
+            }
+        }
+
+        // Sweet, intimate error messages
+        const intimateErrors = [
+            "Oh baby, that button doesn't work for us",
+            "Our love story only has happy endings",
+            "Come to me, try the beautiful red button",
+            "You're my forever, there's no escape",
+            "My heart beats only for your 'yes'",
+            "Let me love you forever - say yes",
+            "You're stuck with me for eternity, my love",
+            "Our souls are connected - choose yes"
+        ];
+
+        let errorTimeout;
+        let noClicks = 0;
+
+        // Show intimate error
+        function showIntimateError(message) {
+            errorText.textContent = message;
+            errorMessage.style.display = 'block';
+            
+            clearTimeout(errorTimeout);
+            errorTimeout = setTimeout(() => {
+                errorMessage.style.display = 'none';
+            }, 3500);
+            
+            createFloatingElements('heart', 5);
+        }
+
+        // No button - Sensual resistance
+        noBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            noClicks++;
+            
+            const errorIndex = Math.min(noClicks - 1, intimateErrors.length - 1);
+            showIntimateError(intimateErrors[errorIndex]);
+            
+            // Sensual movement
+            const maxX = window.innerWidth - this.offsetWidth - 100;
+            const maxY = window.innerHeight - this.offsetHeight - 100;
+            const randomX = Math.max(100, Math.random() * maxX);
+            const randomY = Math.max(100, Math.random() * maxY);
+            
+            this.style.position = 'fixed';
+            this.style.left = `${randomX}px`;
+            this.style.top = `${randomY}px`;
+            this.style.zIndex = '1000';
+            this.style.transition = 'all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            
+            // Shrink sensually
+            const scale = Math.max(0.3, 1 - (noClicks * 0.15));
+            this.style.transform = `scale(${scale}) rotate(${Math.random() * 20 - 10}deg)`;
+            
+            // Add sparkles
+            createFloatingElements('sparkle', 10);
+        });
+
+        // YES button - The ultimate romantic moment
+        yesBtn.addEventListener('click', function() {
+            // Create explosion of hearts
+            createFloatingElements('heart', 100);
+            createFloatingElements('sparkle', 50);
+            
+            // Sensual button transformation
+            this.style.animation = 'none';
+            this.animate([
+                { transform: 'scale(1)', background: 'linear-gradient(45deg, #ff3366, #ff758c)' },
+                { transform: 'scale(1.2)', background: 'linear-gradient(45deg, #ff3366, #7b61ff)' },
+                { transform: 'scale(1)', background: 'linear-gradient(45deg, #00cc66, #00ff99)' }
+            ], {
+                duration: 1500,
+                easing: 'cubic-bezier(0.175, 0.885, 0.32, 1.275)'
+            });
+            
+            // Update button text and style
+            setTimeout(() => {
+                yesBtn.innerHTML = '<i class="fas fa-heartbeat"></i> I LOVE YOU, MWIKALI';
+                yesBtn.style.background = 'linear-gradient(45deg, #00cc66, #00ff99)';
+                yesBtn.style.boxShadow = '0 0 60px rgba(0, 255, 153, 0.6)';
+                yesBtn.style.borderColor = 'rgba(255, 255, 255, 0.5)';
+                
+                // Hide no button sensually
+                noBtn.style.opacity = '0';
+                noBtn.style.transform = 'scale(0) rotate(180deg)';
+                setTimeout(() => noBtn.style.display = 'none', 1000);
+            }, 1000);
+            
+            // Show GIF after 1.5 seconds
+            setTimeout(() => {
+                gifDisplay.classList.add('active');
+                gifDisplay.scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'center' 
+                });
+                
+                // Play sensual heartbeat sound
+                try {
+                    const audio = new Audio('https://assets.mixkit.co/sfx/preview/mixkit-heartbeat-1184.mp3');
+                    audio.volume = 0.4;
+                    audio.play();
+                } catch (e) {
+                    // Fallback
+                }
+            }, 1500);
+            
+            // Show ultimate love message after 5 seconds
+            setTimeout(() => {
+                // Build the intimate message
+                let messageHTML = '';
+                ultimateLoveMessage.forEach((paragraph, index) => {
+                    messageHTML += `<p style="--i: ${index}">${paragraph}</p>`;
+                });
+                intimateMessage.innerHTML = messageHTML;
+                
+                // Show message section
+                loveMessageSection.classList.add('active');
+                loveMessageSection.scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'start' 
+                });
+                
+                // Create golden rain
+                createGoldenRain();
+                
+                // Play romantic music
+                try {
+                    const romanticAudio = new Audio('https://assets.mixkit.co/music/preview/mixkit-serene-view-443.mp3');
+                    romanticAudio.volume = 0.3;
+                    romanticAudio.loop = true;
+                    romanticAudio.play();
+                } catch (e) {
+                    // Fallback
+                }
+            }, 5000);
+        });
+
+        // Golden rain effect
+        function createGoldenRain() {
+            for (let i = 0; i < 150; i++) {
+                setTimeout(() => {
+                    const gold = document.createElement('div');
+                    gold.style.position = 'fixed';
+                    gold.style.left = `${Math.random() * 100}%`;
+                    gold.style.top = '-20px';
+                    gold.style.width = `${Math.random() * 10 + 2}px`;
+                    gold.style.height = `${Math.random() * 10 + 2}px`;
+                    gold.style.background = 'linear-gradient(to bottom, #ffd700, #ffed4e, #ffd700)';
+                    gold.style.borderRadius = '50%';
+                    gold.style.zIndex = '1000';
+                    gold.style.pointerEvents = 'none';
+                    gold.style.boxShadow = '0 0 20px #ffd700';
+                    document.body.appendChild(gold);
+                    
+                    gold.animate([
+                        { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+                        { transform: `translateY(${window.innerHeight + 100}px) rotate(${Math.random() * 720}deg)`, opacity: 0 }
+                    ], {
+                        duration: 3000 + Math.random() * 3000,
+                        easing: 'cubic-bezier(0.175, 0.885, 0.32, 1.275)'
+                    });
+                    
+                    setTimeout(() => gold.remove(), 6000);
+                }, i * 30);
+            }
+        }
+
+        // Initialize floating elements
+        setInterval(() => createFloatingElements('heart', 3), 2000);
+        setInterval(() => createFloatingElements('sparkle', 2), 3000);
+        
+        // Initial elements
+        setTimeout(() => {
+            createFloatingElements('heart', 20);
+            createFloatingElements('sparkle', 10);
+        }, 1000);
+
+        // Welcome message
+        setTimeout(() => {
+            showIntimateError("Welcome to my heart, my beautiful Mwikali... ❤️");
+        }, 2000);
+
+        // Mouse follower - intimate hearts
+        document.addEventListener('mousemove', (e) => {
+            if (Math.random() > 0.9) {
+                const heart = document.createElement('div');
+                heart.style.position = 'fixed';
+                heart.style.left = `${e.clientX}px`;
+                heart.style.top = `${e.clientY}px`;
+                heart.style.color = Math.random() > 0.5 ? '#ff3366' : '#ff758c';
+                heart.style.fontSize = `${Math.random() * 25 + 15}px`;
+                heart.style.pointerEvents = 'none';
+                heart.style.zIndex = '1000';
+                heart.style.opacity = '0.8';
+                heart.innerHTML = Math.random() > 0.5 ? '💗' : '💓';
+                heart.style.textShadow = '0 0 20px currentColor';
+                document.body.appendChild(heart);
+                
+                heart.animate([
+                    { transform: 'translate(0, 0) scale(1)', opacity: 0.8 },
+                    { transform: `translate(${Math.random() * 100 - 50}px, -${Math.random() * 150 + 50}px) scale(0)`, opacity: 0 }
+                ], {
+                    duration: 1200,
+                    easing: 'cubic-bezier(0.175, 0.885, 0.32, 1.275)'
+                });
+                
+                setTimeout(() => heart.remove(), 1200);
+            }
+        });
+
+        // Add paragraph animation delay
+        setTimeout(() => {
+            const paragraphs = document.querySelectorAll('.intimate-message p');
+            paragraphs.forEach((p, i) => {
+                p.style.animationDelay = `${i * 0.5}s`;
+            });
+        }, 6000);
+    </script>
+</body>
+</html>
